@@ -27,9 +27,16 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "ਪੰਜਾਬੀ ਆਵਾਜ਼ਾਂ — Old Songs, New Vibes",
-  description:
-    "A nostalgia radio for Punjabi golden hits — old songs, new vibes.",
+  title: "ਪੰਜਾਬੀ Beats — Old Songs, New Vibes | Punjabi Hits Radio",
+  description: "Stream classic and modern Punjabi songs — old golden hits and new vibes, all in one player.",
+  keywords: ["Punjabi songs", "Punjabi golden hits", "Punjabi radio", "old Punjabi songs","Pnanjabi Beats"],
+  openGraph: {
+    title: "...", description: "...", url: "https://panjabibeats.netlify.app/",
+    images: ["/og-image.png"], // 1200x630, use your scene art
+    siteName: "Panjabi Beats",
+  },
+  twitter: { card: "summary_large_image" },
+  alternates: { canonical: "https://panjabibeats.netlify.app/" },
 };
 
 export const viewport: Viewport = {
