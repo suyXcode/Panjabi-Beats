@@ -1,4 +1,4 @@
-# ਪੰਜਾਬੀ ਆਵਾਜ਼ਾਂ — Old Songs, New Vibes
+# ਪੰਜਾਬੀ Beats— Old Songs, New Vibes
 
 A single-page nostalgia radio built with Next.js (App Router) + TypeScript +
 Tailwind v4. No audio files — playback is driven live by the YouTube IFrame
